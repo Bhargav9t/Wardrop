@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #030712; /* gray-950 */
+  color: #f9fafb; /* gray-50 */
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}

@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+zeroconf
+cryptography
+pydantic
+pywin32
+pystray
+Pillow
+requests
